@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= fruit.name %>
+    </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <%- include('../partials/nav.ejs') %>
+        <h1>
+            <%= fruit.name %>
+        </h1>
+        <img class="fruit-photo" src="<%= fruit.image %>" alt="">
+        <p>
+            <%= fruit.isReadyToEat %>
+        </p>
+
+        <% if (fruit.isReadyToEat===true) { %>
+            <p>The fruit is ready!</p>
+            <% } else { %>
+                <p>The fruit is not ripe yet. 🫠</p>
+                <% } %>
+                
+                <a href="/fruits/<%= fruit._id %>/edit">Edit Fruit</a>
+
+                    <form action="/fruits/<%= fruit._id %>?_method=DELETE" method="POST">
+                        <button class="delete-button" type="submit">Delete Fruit</button>
+                    </form>
+</body>
+
+</html>

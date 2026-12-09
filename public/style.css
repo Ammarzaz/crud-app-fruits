@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  background: #F8FAF5;
+  color: #26382A;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #CAD8C6;
+}
+
+a {
+  color: #28613D;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.hero {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 420px;
+}
+
+input[type=“text”], input[type=“url”], button {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #CAD8C6;
+  border-radius: 6px;
+}
+
+button {
+  background: #28613D;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-button {
+  background: #a33131;
+}
